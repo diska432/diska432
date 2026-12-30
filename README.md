@@ -1,14 +1,14 @@
 ### Hi, I'm Iskander 👋
 
-Computer Science student at the University of Waterloo, graduating in 2027.
+Computer Science student at the University of Waterloo.
 
-- 🔭 Most recently at **Google**, building evaluation tools for voice agents on the Applied AI team.
-- 💻 Also worked at **Cimento AI**, **DraftAid (YC W24)**, **Descartes**, **Feroot (YC W21)**, **Manulife**, and **Smartnet**.
-- 🌱 Interested in AI agents, distributed systems, and backend infrastructure.
-- 💬 Always happy to meet new people and hear about interesting opportunities.
-- 📫 Reach me at [idauleto@uwaterloo.ca](mailto:idauleto@uwaterloo.ca)
-- 🌐 Portfolio: [diska432.github.io](https://diska432.github.io/)
-- ⚽ Outside of code: Soccer, running, reading, movies, and anime. I used to ballroom dance!
+- 🚀 Most recently: Software Engineering Intern on **Google's Agent Engineering Team (Gemini Enterprise)**, built infrastructure and evaluation tools for voice agents.
+- 💼 Also worked at **Cimento AI**, **DraftAid (YC W24)**, **Descartes**, **Feroot (YC W21)**, **Manulife**, and **Smartnet**.
+- 🧠 Interested in AI agents, distributed systems, and backend infrastructure.
+- 🤝 Always happy to meet new people and hear about interesting opportunities.
+- ✉️ Reach me at [idauleto@uwaterloo.ca](mailto:idauleto@uwaterloo.ca)
+- 🗂️ Portfolio: [diska432.github.io](https://diska432.github.io/)
+- ⚽ Outside of code: soccer, running, reading, movies, and anime. I used to ballroom dance!
 
 #### Tech Stack
 
